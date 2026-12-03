@@ -10,31 +10,22 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "query_id": "20261203075220-db2771d8-d45b-42a1-82ce-562e9cc90f46",
-  "process_time": 82,
-  "server_id": "app198",
+  "query_id": "20261203204653-0384bd4f-281d-4acf-92d3-9863fe77a74b",
+  "process_time": 103,
+  "server_id": "app195",
   "build_version": "v0.12.5-2026.12.02",
   "pipeline": "1551086",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-03T07:52:20.554867",
+  "time": "2026-12-03T20:46:53.947949",
   "data": {
     "prefixes": [
-      {
-        "prefix": "165.140.13.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-11-19T00:00:00",
-            "endtime": "2026-12-03T00:00:00"
-          }
-        ]
-      },
       {
         "prefix": "165.140.12.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-19T00:00:00",
-            "endtime": "2026-12-03T00:00:00"
+            "starttime": "2026-11-19T16:00:00",
+            "endtime": "2026-12-03T16:00:00"
           }
         ]
       },
@@ -42,16 +33,25 @@
         "prefix": "165.140.14.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-19T00:00:00",
-            "endtime": "2026-12-03T00:00:00"
+            "starttime": "2026-11-19T16:00:00",
+            "endtime": "2026-12-03T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "165.140.13.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T16:00:00",
+            "endtime": "2026-12-03T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-19T00:00:00",
-    "query_endtime": "2026-12-03T00:00:00",
+    "query_starttime": "2026-11-19T16:00:00",
+    "query_endtime": "2026-12-03T16:00:00",
     "resource": "400215",
-    "latest_time": "2026-12-03T00:00:00",
+    "latest_time": "2026-12-03T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "SambaNova",

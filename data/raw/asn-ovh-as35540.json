@@ -10,22 +10,22 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "query_id": "20261203075157-5fc677e6-f2f2-4a0a-9e22-2e50169053e9",
-  "process_time": 79,
-  "server_id": "app190",
+  "query_id": "20261203204451-b2ef62a0-ef6a-4df1-963a-0eb382d537d5",
+  "process_time": 94,
+  "server_id": "app194",
   "build_version": "v0.12.5-2026.12.02",
   "pipeline": "1551086",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-03T07:51:57.803033",
+  "time": "2026-12-03T20:44:52.061130",
   "data": {
     "prefixes": [
       {
-        "prefix": "151.127.0.0/16",
+        "prefix": "109.190.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-11-19T00:00:00",
-            "endtime": "2026-12-03T00:00:00"
+            "starttime": "2026-11-19T16:00:00",
+            "endtime": "2026-12-03T16:00:00"
           }
         ]
       },
@@ -33,25 +33,25 @@
         "prefix": "2001:41d0:fc00::/38",
         "timelines": [
           {
-            "starttime": "2026-11-19T00:00:00",
-            "endtime": "2026-12-03T00:00:00"
+            "starttime": "2026-11-19T16:00:00",
+            "endtime": "2026-12-03T16:00:00"
           }
         ]
       },
       {
-        "prefix": "109.190.0.0/16",
+        "prefix": "151.127.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-11-19T00:00:00",
-            "endtime": "2026-12-03T00:00:00"
+            "starttime": "2026-11-19T16:00:00",
+            "endtime": "2026-12-03T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-19T00:00:00",
-    "query_endtime": "2026-12-03T00:00:00",
+    "query_starttime": "2026-11-19T16:00:00",
+    "query_endtime": "2026-12-03T16:00:00",
     "resource": "35540",
-    "latest_time": "2026-12-03T00:00:00",
+    "latest_time": "2026-12-03T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "OVHcloud (US)",
