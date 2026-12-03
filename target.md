@@ -52,7 +52,27 @@ Hetzner (AS24940), Scaleway (AS12876), IONOS (AS8560).
 - [ ] **OUTSCALE** (Dassault, SecNumCloud) — confirm ASN before adding
 - [ ] **Aruba Cloud** (IT) — confirm ASN before adding
 - [ ] **Kingsoft Cloud** (CN) — confirm ASN before adding
-- [ ] **G42/Core42** (UAE), **Yandex Cloud** (AS200350, sanctions caveat) — optional
+- [x] **G42/Core42** (UAE) — AS218669, added with the AI ASN batch
+- [ ] **Yandex Cloud** (AS200350, sanctions caveat) — optional
+
+## AI labs and neoclouds (follow-ups)
+
+First-party feeds (Anthropic, OpenAI agents/connectors, Mistral, Apple,
+Google crawlers) and ASNs for CoreWeave, Crusoe, Nebius, Voltage Park,
+TensorWave, Fluidstack, Nscale, Together AI, Groq, SambaNova, Core42, HUMAIN,
+Meta, Anthropic, OpenAI, xAI and Mistral were added 2026-12-03.
+
+- [ ] **Lambda** — ASN not found via RIPEstat name search; confirm on PeeringDB
+- [ ] **RunPod** — AS402980 registered, nothing announced as of 2026-12-03
+- [ ] **Cerebras, Hyperbolic, Vast.ai** — no ASN found; likely hosted on others
+- [ ] **Amazonbot** — https://developer.amazon.com/amazonbot/ip-addresses/
+      serves HTML, needs a scraper
+- [ ] **Anthropic API** (160.79.104.0/23, 2607:6bc0::/48) — documented at
+      https://docs.anthropic.com/en/api/ip-addresses, no JSON feed; covered by
+      the AS399358 ASN file for now
+- [ ] **xAI, Common Crawl (CCBot)** — no first-party IP feed published
+- [ ] **Render** — per-region outbound ranges, dashboard only
+- **Cohere** — AS36466 "Cohere Communications" is an unrelated telecom; do not add
 
 ## Dead / not applicable (do not add)
 

@@ -1,62 +1,380 @@
 [
   {
     "entity": "Atlassian",
-    "filename": ["atlassian.json"],
+    "filename": [
+      "atlassian.json"
+    ],
     "purpose": "SaaS",
     "business": "software as a service"
   },
   {
     "entity": "Amazon Web Services (AWS)",
-    "filename": ["aws.json"],
+    "filename": [
+      "aws.json"
+    ],
     "purpose": "CSP",
-    "business": "cloud service provider"
+    "business": "cloud service provider",
+    "segments": [
+      "hyperscaler"
+    ]
   },
   {
     "entity": "Microsoft Azure",
-    "filename": ["azure-china.json", "azure-germany.json", "azure-gov", "azure-public"],
+    "filename": [
+      "azure-china.json",
+      "azure-germany.json",
+      "azure-gov",
+      "azure-public"
+    ],
     "purpose": "CSP",
-    "business": "cloud service provider"
+    "business": "cloud service provider",
+    "segments": [
+      "hyperscaler"
+    ]
   },
   {
     "entity": "Cloudflare",
-    "filename": ["cloudflare-ipv4.txt", "cloudflare-ipv6.txt"],
+    "filename": [
+      "cloudflare-ipv4.txt",
+      "cloudflare-ipv6.txt"
+    ],
     "purpose": "CDN",
     "business": "Content Delivery Network"
   },
   {
     "entity": "Datadog",
-    "filename": ["datadog.json"],
+    "filename": [
+      "datadog.json"
+    ],
     "purpose": "SaaS",
     "business": "software as a service"
   },
   {
     "entity": "Fastly",
-    "filename": ["fastly.json"],
+    "filename": [
+      "fastly.json"
+    ],
     "purpose": "CDN",
     "business": "Content Delivery Network"
   },
   {
     "entity": "Google Cloud Platform (GCP)",
-    "filename": ["gcp.txt"],
+    "filename": [
+      "gcp.txt"
+    ],
     "purpose": "CSP",
-    "business": "cloud service provider"
+    "business": "cloud service provider",
+    "segments": [
+      "hyperscaler"
+    ]
   },
   {
     "entity": "Github",
-    "filename": ["Github.json"],
+    "filename": [
+      "Github.json"
+    ],
     "purpose": "SaaS",
     "business": "software as a service"
   },
   {
     "entity": "Pingdom",
-    "filename": ["pingdom.json"],
+    "filename": [
+      "pingdom.json"
+    ],
     "purpose": "SaaS",
     "business": "software as a service"
   },
   {
     "entity": "Zoom",
-    "filename": ["zoom-crc.txt", "zoom-meeting.txt", "zoom-phone.txt", "zoom-range.txt"],
+    "filename": [
+      "zoom-crc.txt",
+      "zoom-meeting.txt",
+      "zoom-phone.txt",
+      "zoom-range.txt"
+    ],
     "purpose": "SaaS",
     "business": "software as a service"
+  },
+  {
+    "entity": "Oracle Cloud Infrastructure (OCI)",
+    "filename": [
+      "oracle.json"
+    ],
+    "purpose": "CSP",
+    "business": "cloud service provider",
+    "segments": [
+      "hyperscaler"
+    ]
+  },
+  {
+    "entity": "Meta",
+    "filename": [
+      "asn-meta-as32934.json"
+    ],
+    "purpose": "AI",
+    "business": "social platforms and Llama / Meta AI",
+    "segments": [
+      "hyperscaler",
+      "frontier-lab"
+    ],
+    "note": "ASN-derived; no bot-specific feed"
+  },
+  {
+    "entity": "Google crawlers and fetchers",
+    "filename": [
+      "googlebot.json",
+      "googlebot-special-crawlers.json",
+      "googlebot-user-triggered-fetchers.json",
+      "googlebot-user-triggered-fetchers-google.json",
+      "googlebot-user-triggered-agents.json"
+    ],
+    "purpose": "Bot",
+    "business": "web crawler and AI agent fetcher",
+    "segments": [
+      "hyperscaler",
+      "frontier-lab"
+    ]
+  },
+  {
+    "entity": "Microsoft Bingbot",
+    "filename": [
+      "bing-bingbot.json"
+    ],
+    "purpose": "Bot",
+    "business": "web crawler",
+    "segments": [
+      "hyperscaler"
+    ]
+  },
+  {
+    "entity": "Anthropic",
+    "filename": [
+      "anthropic-bots.json",
+      "asn-anthropic-as399358.json"
+    ],
+    "purpose": "AI",
+    "business": "frontier AI lab",
+    "segments": [
+      "frontier-lab"
+    ]
+  },
+  {
+    "entity": "OpenAI",
+    "filename": [
+      "openai-gptbot.json",
+      "openai-chatgpt-user.json",
+      "openai-searchbot.json",
+      "openai-chatgpt-agents.json",
+      "openai-chatgpt-connectors.json",
+      "asn-openai-as401864.json"
+    ],
+    "purpose": "AI",
+    "business": "frontier AI lab",
+    "segments": [
+      "frontier-lab"
+    ]
+  },
+  {
+    "entity": "xAI",
+    "filename": [
+      "asn-xai-as400297.json"
+    ],
+    "purpose": "AI",
+    "business": "frontier AI lab",
+    "segments": [
+      "frontier-lab"
+    ],
+    "note": "no published crawler IP feed"
+  },
+  {
+    "entity": "Mistral AI",
+    "filename": [
+      "mistral-mistralai-user.json",
+      "mistral-mistralai-index.json",
+      "asn-mistral-as212949.json",
+      "asn-mistral-as209952.json"
+    ],
+    "purpose": "AI",
+    "business": "frontier AI lab, also runs Mistral Compute",
+    "segments": [
+      "frontier-lab",
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Apple",
+    "filename": [
+      "apple-applebot.json"
+    ],
+    "purpose": "Bot",
+    "business": "web crawler (Siri, Spotlight, Apple Intelligence)",
+    "segments": [
+      "big-tech"
+    ]
+  },
+  {
+    "entity": "CoreWeave",
+    "filename": [
+      "asn-coreweave-as33425.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Crusoe",
+    "filename": [
+      "asn-crusoe-as26356.json",
+      "asn-crusoe-as401405.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Nebius",
+    "filename": [
+      "asn-nebius-as213291.json",
+      "asn-nebius-as200632.json",
+      "asn-nebius-as203326.json",
+      "asn-nebius-as210560.json",
+      "asn-nebius-as211318.json",
+      "asn-nebius-as214415.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Voltage Park",
+    "filename": [
+      "asn-voltagepark-as46082.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "TensorWave",
+    "filename": [
+      "asn-tensorwave-as401319.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud (AMD)",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Fluidstack",
+    "filename": [
+      "asn-fluidstack-as23112.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Nscale",
+    "filename": [
+      "asn-nscale-as214659.json",
+      "asn-nscale-as215682.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU cloud",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Together AI",
+    "filename": [
+      "asn-together-as401506.json",
+      "asn-together-as36346.json"
+    ],
+    "purpose": "AI",
+    "business": "GPU clusters and open-model inference",
+    "segments": [
+      "neocloud",
+      "intermediary"
+    ]
+  },
+  {
+    "entity": "Core42 (G42)",
+    "filename": [
+      "asn-core42-as218669.json"
+    ],
+    "purpose": "AI",
+    "business": "sovereign AI cloud (UAE)",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "HUMAIN",
+    "filename": [
+      "asn-humain-as197858.json"
+    ],
+    "purpose": "AI",
+    "business": "sovereign AI cloud (Saudi Arabia)",
+    "segments": [
+      "neocloud"
+    ]
+  },
+  {
+    "entity": "Groq",
+    "filename": [
+      "asn-groq-as40214.json"
+    ],
+    "purpose": "AI",
+    "business": "AI inference provider",
+    "segments": [
+      "intermediary"
+    ]
+  },
+  {
+    "entity": "SambaNova",
+    "filename": [
+      "asn-sambanova-as400215.json"
+    ],
+    "purpose": "AI",
+    "business": "AI inference provider",
+    "segments": [
+      "intermediary"
+    ]
+  },
+  {
+    "entity": "Perplexity",
+    "filename": [
+      "perplexity-perplexitybot.json",
+      "perplexity-user.json"
+    ],
+    "purpose": "AI",
+    "business": "AI answer engine",
+    "segments": [
+      "intermediary"
+    ]
+  },
+  {
+    "entity": "DuckDuckGo",
+    "filename": [
+      "duckduckgo-duckduckbot.json",
+      "duckduckgo-duckassistbot.json"
+    ],
+    "purpose": "Bot",
+    "business": "search engine with AI answers from third-party models",
+    "segments": [
+      "intermediary"
+    ]
   }
 ]
