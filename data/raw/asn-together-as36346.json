@@ -1,0 +1,55 @@
+{
+  "messages": [
+    [
+      "info",
+      "Results exclude routes with very low visibility (less than 10 RIS full-feed peers seeing)."
+    ]
+  ],
+  "see_also": [],
+  "version": "1.2",
+  "data_call_name": "announced-prefixes",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261203075217-d5d205bc-5bb4-41c5-a739-a475a124cd2c",
+  "process_time": 100,
+  "server_id": "app174",
+  "build_version": "v0.12.5-2026.12.02",
+  "pipeline": "1551086",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-03T07:52:17.657551",
+  "data": {
+    "prefixes": [
+      {
+        "prefix": "2604:4880::/32",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "23.152.156.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      }
+    ],
+    "query_starttime": "2026-11-19T00:00:00",
+    "query_endtime": "2026-12-03T00:00:00",
+    "resource": "36346",
+    "latest_time": "2026-12-03T00:00:00",
+    "earliest_time": "2000-08-01T00:00:00"
+  },
+  "for": "Together AI (infrastructure)",
+  "asn": "AS36346",
+  "segments": [
+    "neocloud",
+    "intermediary"
+  ],
+  "segmentNote": "GPU clusters plus serverless inference of open models"
+}

@@ -1,0 +1,35 @@
+{
+  "messages": [
+    [
+      "info",
+      "Results exclude routes with very low visibility (less than 10 RIS full-feed peers seeing)."
+    ]
+  ],
+  "see_also": [],
+  "version": "1.2",
+  "data_call_name": "announced-prefixes",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261203075203-cb2bc2d4-a745-4c21-8d87-54bfb262125e",
+  "process_time": 68,
+  "server_id": "app161",
+  "build_version": "v0.12.5-2026.12.02",
+  "pipeline": "1551086",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-03T07:52:03.305353",
+  "data": {
+    "prefixes": [],
+    "query_starttime": "2026-11-19T00:00:00",
+    "query_endtime": "2026-12-03T00:00:00",
+    "resource": "401864",
+    "latest_time": "2026-12-03T00:00:00",
+    "earliest_time": "2000-08-01T00:00:00"
+  },
+  "for": "OpenAI",
+  "asn": "AS401864",
+  "segments": [
+    "frontier-lab"
+  ],
+  "segmentNote": "registered; no prefixes announced as of 2026-12"
+}

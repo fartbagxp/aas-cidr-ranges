@@ -1,0 +1,44 @@
+{
+  "messages": [
+    [
+      "info",
+      "Results exclude routes with very low visibility (less than 10 RIS full-feed peers seeing)."
+    ]
+  ],
+  "see_also": [],
+  "version": "1.2",
+  "data_call_name": "announced-prefixes",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261203075203-9af497de-d624-486f-9e49-a816259a35cb",
+  "process_time": 89,
+  "server_id": "app190",
+  "build_version": "v0.12.5-2026.12.02",
+  "pipeline": "1551086",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-03T07:52:03.883292",
+  "data": {
+    "prefixes": [
+      {
+        "prefix": "31.207.0.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      }
+    ],
+    "query_starttime": "2026-11-19T00:00:00",
+    "query_endtime": "2026-12-03T00:00:00",
+    "resource": "400297",
+    "latest_time": "2026-12-03T00:00:00",
+    "earliest_time": "2000-08-01T00:00:00"
+  },
+  "for": "xAI",
+  "asn": "AS400297",
+  "segments": [
+    "frontier-lab"
+  ]
+}

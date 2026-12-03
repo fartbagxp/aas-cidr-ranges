@@ -1,0 +1,152 @@
+{
+  "messages": [
+    [
+      "info",
+      "Results exclude routes with very low visibility (less than 10 RIS full-feed peers seeing)."
+    ]
+  ],
+  "see_also": [],
+  "version": "1.2",
+  "data_call_name": "announced-prefixes",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261203075211-e160ccad-f610-4d5c-ab3c-b199dd640fe2",
+  "process_time": 120,
+  "server_id": "app166",
+  "build_version": "v0.12.5-2026.12.02",
+  "pipeline": "1551086",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-03T07:52:11.536027",
+  "data": {
+    "prefixes": [
+      {
+        "prefix": "2a13:5940:120::/44",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5947:137::/48",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5944:20::/44",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "185.175.109.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "66.201.2.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "185.175.108.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5947:134::/48",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "66.201.4.0/22",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "185.175.110.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "213.239.168.0/21",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "213.239.160.0/21",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "66.201.1.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "185.175.111.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      }
+    ],
+    "query_starttime": "2026-11-19T00:00:00",
+    "query_endtime": "2026-12-03T00:00:00",
+    "resource": "214415",
+    "latest_time": "2026-12-03T00:00:00",
+    "earliest_time": "2000-08-01T00:00:00"
+  },
+  "for": "Nebius",
+  "asn": "AS214415",
+  "segments": [
+    "neocloud"
+  ]
+}

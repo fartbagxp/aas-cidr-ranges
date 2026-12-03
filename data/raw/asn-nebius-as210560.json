@@ -1,0 +1,71 @@
+{
+  "messages": [
+    [
+      "info",
+      "Results exclude routes with very low visibility (less than 10 RIS full-feed peers seeing)."
+    ]
+  ],
+  "see_also": [],
+  "version": "1.2",
+  "data_call_name": "announced-prefixes",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261203075210-4b1c9dbf-2a8b-4709-9320-55340aa45ebe",
+  "process_time": 87,
+  "server_id": "app162",
+  "build_version": "v0.12.5-2026.12.02",
+  "pipeline": "1551086",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-03T07:52:10.270336",
+  "data": {
+    "prefixes": [
+      {
+        "prefix": "89.124.40.0/22",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "46.243.144.0/22",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a11:f740:20::/44",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5947:135::/48",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      }
+    ],
+    "query_starttime": "2026-11-19T00:00:00",
+    "query_endtime": "2026-12-03T00:00:00",
+    "resource": "210560",
+    "latest_time": "2026-12-03T00:00:00",
+    "earliest_time": "2000-08-01T00:00:00"
+  },
+  "for": "Nebius (Israel)",
+  "asn": "AS210560",
+  "segments": [
+    "neocloud"
+  ]
+}

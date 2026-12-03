@@ -1,0 +1,108 @@
+{
+  "messages": [
+    [
+      "info",
+      "Results exclude routes with very low visibility (less than 10 RIS full-feed peers seeing)."
+    ]
+  ],
+  "see_also": [],
+  "version": "1.2",
+  "data_call_name": "announced-prefixes",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261203075218-3ac883eb-9478-4cea-af42-96093a9e2805",
+  "process_time": 126,
+  "server_id": "app193",
+  "build_version": "v0.12.5-2026.12.02",
+  "pipeline": "1551086",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-03T07:52:18.269745",
+  "data": {
+    "prefixes": [
+      {
+        "prefix": "77.242.254.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.252.0/22",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.244.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.244.0/23",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.255.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.245.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.246.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-19T00:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "77.242.253.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-20T08:00:00",
+            "endtime": "2026-12-03T00:00:00"
+          }
+        ]
+      }
+    ],
+    "query_starttime": "2026-11-19T00:00:00",
+    "query_endtime": "2026-12-03T00:00:00",
+    "resource": "218669",
+    "latest_time": "2026-12-03T00:00:00",
+    "earliest_time": "2000-08-01T00:00:00"
+  },
+  "for": "Core42 (G42)",
+  "asn": "AS218669",
+  "segments": [
+    "neocloud"
+  ],
+  "segmentNote": "sovereign AI cloud (UAE)"
+}
