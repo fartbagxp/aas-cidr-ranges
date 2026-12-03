@@ -19,3 +19,26 @@ The returned data should provide the user with an understanding where this IP co
 - Cloud Service Provider (ex. Amazon Web Services - AWS, Microsoft Azure, Google Cloud, Oracle Cloud, etc).
 - Content Delivery Network (ex. Cloudflare, Fastly)
 - Tier 1 networks (ex. Lumen/CenturyLink, AT&T)
+
+## AI market segments
+
+Entries in `classification.json` and the AI-related raw files carry a
+`segments` list, primary segment first, using the labels these companies and
+the analysts who cover them use:
+
+- `hyperscaler` - the largest public cloud / hyperscale data center operators
+  (AWS, Microsoft, Google, Oracle, Meta).
+- `neocloud` - GPU-first clouds built for AI training and inference
+  (CoreWeave, Crusoe, Nebius, Lambda, Voltage Park, TensorWave, Fluidstack,
+  Nscale). Sovereign AI clouds (Core42, HUMAIN) are tagged here too, with a
+  note.
+- `frontier-lab` - companies training frontier foundation models (Anthropic,
+  OpenAI, Google DeepMind, Meta, xAI, Mistral).
+- `intermediary` - companies between users and someone else's models: inference
+  providers serving open models (Groq, SambaNova, Together AI) and answer
+  engines built on third-party models (Perplexity, DuckDuckGo).
+- `big-tech` - large tech companies that are none of the above (Apple).
+
+A company can hold more than one segment: Google and Meta are both
+`hyperscaler` and `frontier-lab`, and Together AI is both `neocloud` and
+`intermediary`.

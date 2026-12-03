@@ -1,5 +1,7 @@
 import json
 
+from src.dl.download_anthropic import AnthropicCidrDownloader
+from src.dl.download_apple import AppleCidrDownloader
 from src.dl.download_asn import AsnCidrDownloader
 from src.dl.download_public_dns import PublicDnsCidrDownloader
 from src.dl.download_aws import AWSCidrDownloader
@@ -18,12 +20,14 @@ from src.dl.download_fastly import FastlyCidrDownloader
 from src.dl.download_gcore import GcoreCidrDownloader
 from src.dl.download_github import GithubCidrDownloader
 from src.dl.download_google import GcpCidrDownloader
+from src.dl.download_google_crawlers import GoogleCrawlerCidrDownloader
 from src.dl.download_grafana import GrafanaCidrDownloader
 from src.dl.download_iana import IanaCidrDownloader
 from src.dl.download_icloud_relay import ICloudRelayCidrDownloader
 from src.dl.download_imperva import ImpervaCidrDownloader
 from src.dl.download_linode import LinodeCidrDownloader
 from src.dl.download_microsoft365 import Microsoft365CidrDownloader
+from src.dl.download_mistral import MistralCidrDownloader
 from src.dl.download_mongodb import MongoDBAtlasCidrDownloader
 from src.dl.download_newrelic import NewRelicCidrDownloader
 from src.dl.download_okta import OktaCidrDownloader
@@ -309,6 +313,19 @@ def update():
     result = perplexity_downloader.get_range(config)
     if result is not None:
       writer.write(f"data/raw/{config['name']}", json.dumps(result, indent=2))
+
+  # AI labs and big-tech crawler / agent egress feeds. All share the
+  # {creationTime, prefixes: [{ipv4Prefix|ipv6Prefix}]} format.
+  for downloader in (
+    AnthropicCidrDownloader(),
+    MistralCidrDownloader(),
+    AppleCidrDownloader(),
+    GoogleCrawlerCidrDownloader(),
+  ):
+    for config in downloader.get_config():
+      result = downloader.get_range(config)
+      if result is not None:
+        writer.write(f"data/raw/{config['name']}", json.dumps(result, indent=2))
 
   statuscake_downloader = StatusCakeCidrDownloader()
   result = statuscake_downloader.get_range()

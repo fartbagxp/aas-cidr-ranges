@@ -13,8 +13,13 @@ import json
 
 import requests
 
+from src.dl.download_anthropic import AnthropicCidrDownloader
+from src.dl.download_apple import AppleCidrDownloader
+from src.dl.download_asn import AsnCidrDownloader
 from src.dl.download_bing import BingCidrDownloader
 from src.dl.download_duckduckgo import DuckDuckGoCidrDownloader
+from src.dl.download_google_crawlers import GoogleCrawlerCidrDownloader
+from src.dl.download_mistral import MistralCidrDownloader
 from src.dl.download_openai import OpenAICidrDownloader
 from src.dl.download_perplexity import PerplexityCidrDownloader
 from src.dl.download_statuscake import StatusCakeCidrDownloader
@@ -48,15 +53,18 @@ class TestOpenAI:
         result = downloader.get_range(gptbot)
 
         assert result['for'] == gptbot['for']
+        assert result['segments'] == ['frontier-lab']
         assert result['prefixes'] == payload['prefixes']
 
-    def test_get_config_has_three_bots(self):
+    def test_get_config_has_bots_and_egress(self):
         downloader = OpenAICidrDownloader()
         names = {c['name'] for c in downloader.get_config()}
         assert names == {
             'openai-gptbot.json',
             'openai-chatgpt-user.json',
             'openai-searchbot.json',
+            'openai-chatgpt-agents.json',
+            'openai-chatgpt-connectors.json',
         }
 
     def test_get_range_returns_none_on_failure(self, monkeypatch):
@@ -180,3 +188,89 @@ class TestStatusCake:
 
         monkeypatch.setattr(requests, 'get', fake_get)
         assert StatusCakeCidrDownloader().get_range() is None
+
+
+SEGMENTS = {'hyperscaler', 'neocloud', 'frontier-lab', 'intermediary', 'big-tech'}
+
+JSON_FEED_DOWNLOADERS = [
+    (AnthropicCidrDownloader, {'anthropic-bots.json'}),
+    (MistralCidrDownloader, {'mistral-mistralai-user.json', 'mistral-mistralai-index.json'}),
+    (AppleCidrDownloader, {'apple-applebot.json'}),
+    (GoogleCrawlerCidrDownloader, {
+        'googlebot.json',
+        'googlebot-special-crawlers.json',
+        'googlebot-user-triggered-fetchers.json',
+        'googlebot-user-triggered-fetchers-google.json',
+        'googlebot-user-triggered-agents.json',
+    }),
+    (OpenAICidrDownloader, None),
+]
+
+
+class TestAiFeeds:
+    def test_config_names(self):
+        for cls, expected in JSON_FEED_DOWNLOADERS:
+            if expected is not None:
+                assert {c['name'] for c in cls().get_config()} == expected
+
+    def test_segments_are_known(self):
+        for cls, _ in JSON_FEED_DOWNLOADERS:
+            for c in cls().get_config():
+                assert c['segments'] and set(c['segments']) <= SEGMENTS, c['name']
+
+    def test_google_crawler_files_avoid_google_prefix(self):
+        # ipseek classifies a leading "google" token as cloud infrastructure.
+        for c in GoogleCrawlerCidrDownloader().get_config():
+            assert not c['name'].startswith('google-'), c['name']
+
+    def test_get_range_tags_for_and_segments(self, monkeypatch):
+        payload = {'creationTime': '2026-01-01', 'prefixes': [{'ipv4Prefix': '203.0.113.0/24'}]}
+
+        def fake_get(url, timeout=30):
+            return FakeResponse(json_data=dict(payload))
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        for cls, _ in JSON_FEED_DOWNLOADERS:
+            downloader = cls()
+            for c in downloader.get_config():
+                result = downloader.get_range(c)
+                assert result['for'] == c['for']
+                assert result['segments'] == c['segments']
+                assert result['prefixes'] == payload['prefixes']
+
+    def test_get_range_returns_none_on_failure(self, monkeypatch):
+        def fake_get(url, timeout=30):
+            raise requests.exceptions.RequestException('boom')
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        for cls, _ in JSON_FEED_DOWNLOADERS:
+            downloader = cls()
+            assert downloader.get_range(downloader.get_config()[0]) is None
+
+
+class TestAsnSegments:
+    def test_names_unique_and_match_asn(self):
+        config = AsnCidrDownloader().get_config()
+        names = [c['name'] for c in config]
+        assert len(names) == len(set(names))
+        for c in config:
+            assert c['name'].endswith(f"-{c['asn'].lower()}.json"), c['name']
+
+    def test_segments_are_known(self):
+        for c in AsnCidrDownloader().get_config():
+            if 'segments' in c:
+                assert c['segments'] and set(c['segments']) <= SEGMENTS, c['name']
+
+    def test_get_range_passes_segments_through(self, monkeypatch):
+        def fake_get(url, params=None, timeout=None):
+            return FakeResponse(json_data={'data': {'prefixes': [{'prefix': '198.51.100.0/24'}]}})
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        downloader = AsnCidrDownloader()
+        coreweave = next(c for c in downloader.get_config() if c['asn'] == 'AS33425')
+        result = downloader.get_range(coreweave)
+        assert result['segments'] == ['neocloud']
+        assert result['asn'] == 'AS33425'
+
+        hetzner = next(c for c in downloader.get_config() if c['asn'] == 'AS24940')
+        assert 'segments' not in downloader.get_range(hetzner)
