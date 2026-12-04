@@ -10,22 +10,31 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "query_id": "20261203204508-6448b937-9125-4677-b8b1-da3f40f90ca8",
-  "process_time": 77,
-  "server_id": "app179",
+  "query_id": "20261204102709-8f0d3110-7b01-47cf-ab61-9e8681b90103",
+  "process_time": 76,
+  "server_id": "app160",
   "build_version": "v0.12.5-2026.12.02",
   "pipeline": "1551086",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-03T20:45:09.028229",
+  "time": "2026-12-04T10:27:09.552416",
   "data": {
     "prefixes": [
+      {
+        "prefix": "160.79.104.0/23",
+        "timelines": [
+          {
+            "starttime": "2026-11-20T00:00:00",
+            "endtime": "2026-12-04T00:00:00"
+          }
+        ]
+      },
       {
         "prefix": "2607:6bc0:11::/48",
         "timelines": [
           {
-            "starttime": "2026-11-19T16:00:00",
-            "endtime": "2026-12-03T16:00:00"
+            "starttime": "2026-11-20T00:00:00",
+            "endtime": "2026-12-04T00:00:00"
           }
         ]
       },
@@ -33,25 +42,16 @@
         "prefix": "2607:6bc0::/48",
         "timelines": [
           {
-            "starttime": "2026-11-19T16:00:00",
-            "endtime": "2026-12-03T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "160.79.104.0/23",
-        "timelines": [
-          {
-            "starttime": "2026-11-19T16:00:00",
-            "endtime": "2026-12-03T16:00:00"
+            "starttime": "2026-11-20T00:00:00",
+            "endtime": "2026-12-04T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-19T16:00:00",
-    "query_endtime": "2026-12-03T16:00:00",
+    "query_starttime": "2026-11-20T00:00:00",
+    "query_endtime": "2026-12-04T00:00:00",
     "resource": "399358",
-    "latest_time": "2026-12-03T16:00:00",
+    "latest_time": "2026-12-04T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Anthropic",
