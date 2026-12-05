@@ -10,39 +10,40 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "query_id": "20261204102711-a01b56ab-a148-462f-96f3-17c0eca09153",
-  "process_time": 92,
-  "server_id": "app161",
-  "build_version": "v0.12.5-2026.12.02",
-  "pipeline": "1551086",
+  "expiry": "2026-12-05T02:52:41.775779",
+  "query_id": "20261205024741-c1a7e9e9-7fd5-42ca-a6cd-8aab2dd2ac95",
+  "process_time": 327,
+  "server_id": "app167",
+  "build_version": "v0.12.6-2026.12.04",
+  "pipeline": "1555568",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-04T10:27:11.338778",
+  "time": "2026-12-05T02:47:41.778336",
   "data": {
     "prefixes": [
-      {
-        "prefix": "212.115.41.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-11-20T00:00:00",
-            "endtime": "2026-12-04T00:00:00"
-          }
-        ]
-      },
       {
         "prefix": "2a06:2c87:fe00::/48",
         "timelines": [
           {
-            "starttime": "2026-11-20T00:00:00",
-            "endtime": "2026-12-04T00:00:00"
+            "starttime": "2026-11-20T16:00:00",
+            "endtime": "2026-12-04T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "212.115.41.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-20T16:00:00",
+            "endtime": "2026-12-04T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-20T00:00:00",
-    "query_endtime": "2026-12-04T00:00:00",
+    "query_starttime": "2026-11-20T16:00:00",
+    "query_endtime": "2026-12-04T16:00:00",
     "resource": "212949",
-    "latest_time": "2026-12-04T00:00:00",
+    "latest_time": "2026-12-04T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Mistral AI (HQ)",
