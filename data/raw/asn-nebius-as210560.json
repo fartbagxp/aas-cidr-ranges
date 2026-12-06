@@ -10,32 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-05T02:53:00.613523",
-  "query_id": "20261205024800-bf39728e-9b93-4818-953c-fc02794965f9",
-  "process_time": 97,
-  "server_id": "app179",
+  "expiry": "2026-12-06T02:01:47.406189",
+  "query_id": "20261206015647-447c9448-41dd-4eae-a4d4-dde3ffabf194",
+  "process_time": 93,
+  "server_id": "app169",
   "build_version": "v0.12.6-2026.12.04",
   "pipeline": "1555568",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-05T02:48:00.619091",
+  "time": "2026-12-06T01:56:47.408296",
   "data": {
     "prefixes": [
       {
-        "prefix": "89.124.40.0/22",
+        "prefix": "2a13:5947:135::/48",
         "timelines": [
           {
-            "starttime": "2026-11-20T16:00:00",
-            "endtime": "2026-12-04T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a11:f740:20::/44",
-        "timelines": [
-          {
-            "starttime": "2026-11-20T16:00:00",
-            "endtime": "2026-12-04T16:00:00"
+            "starttime": "2026-11-21T16:00:00",
+            "endtime": "2026-12-05T16:00:00"
           }
         ]
       },
@@ -43,25 +34,34 @@
         "prefix": "46.243.144.0/22",
         "timelines": [
           {
-            "starttime": "2026-11-20T16:00:00",
-            "endtime": "2026-12-04T16:00:00"
+            "starttime": "2026-11-21T16:00:00",
+            "endtime": "2026-12-05T16:00:00"
           }
         ]
       },
       {
-        "prefix": "2a13:5947:135::/48",
+        "prefix": "89.124.40.0/22",
         "timelines": [
           {
-            "starttime": "2026-11-20T16:00:00",
-            "endtime": "2026-12-04T16:00:00"
+            "starttime": "2026-11-21T16:00:00",
+            "endtime": "2026-12-05T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a11:f740:20::/44",
+        "timelines": [
+          {
+            "starttime": "2026-11-21T16:00:00",
+            "endtime": "2026-12-05T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-20T16:00:00",
-    "query_endtime": "2026-12-04T16:00:00",
+    "query_starttime": "2026-11-21T16:00:00",
+    "query_endtime": "2026-12-05T16:00:00",
     "resource": "210560",
-    "latest_time": "2026-12-04T16:00:00",
+    "latest_time": "2026-12-05T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Nebius (Israel)",
