@@ -10,32 +10,32 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-07T02:11:41.342198",
-  "query_id": "20261207020641-570d5cbe-3dd2-452e-a1e4-58f2693a6dce",
-  "process_time": 130,
-  "server_id": "app198",
+  "expiry": "2026-12-08T07:00:40.220156",
+  "query_id": "20261208065540-578ee8cc-304a-436d-acae-a60ac48cfc3b",
+  "process_time": 90,
+  "server_id": "app196",
   "build_version": "v0.12.6-2026.12.04",
   "pipeline": "1555568",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-07T02:06:41.344938",
+  "time": "2026-12-08T06:55:40.222271",
   "data": {
     "prefixes": [
-      {
-        "prefix": "165.140.14.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-11-22T16:00:00",
-            "endtime": "2026-12-06T16:00:00"
-          }
-        ]
-      },
       {
         "prefix": "165.140.12.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-22T16:00:00",
-            "endtime": "2026-12-06T16:00:00"
+            "starttime": "2026-11-24T00:00:00",
+            "endtime": "2026-12-08T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "165.140.14.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-24T00:00:00",
+            "endtime": "2026-12-08T00:00:00"
           }
         ]
       },
@@ -43,16 +43,16 @@
         "prefix": "165.140.13.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-22T16:00:00",
-            "endtime": "2026-12-06T16:00:00"
+            "starttime": "2026-11-24T00:00:00",
+            "endtime": "2026-12-08T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-22T16:00:00",
-    "query_endtime": "2026-12-06T16:00:00",
+    "query_starttime": "2026-11-24T00:00:00",
+    "query_endtime": "2026-12-08T00:00:00",
     "resource": "400215",
-    "latest_time": "2026-12-06T16:00:00",
+    "latest_time": "2026-12-08T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "SambaNova",
