@@ -10,23 +10,32 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-08T07:00:29.794309",
-  "query_id": "20261208065529-e7ef28f8-19de-4359-bc75-ab31b5d76dc1",
-  "process_time": 86,
-  "server_id": "app172",
-  "build_version": "v0.12.6-2026.12.04",
-  "pipeline": "1555568",
+  "expiry": "2026-12-09T05:11:12.931701",
+  "query_id": "20261209050612-570ff959-bdaf-4c1a-869f-e1c02b331f7d",
+  "process_time": 157,
+  "server_id": "app163",
+  "build_version": "v0.12.7-2026.12.08",
+  "pipeline": "1561425",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-08T06:55:29.798044",
+  "time": "2026-12-09T05:06:12.933760",
   "data": {
     "prefixes": [
+      {
+        "prefix": "2607:6bc0:11::/48",
+        "timelines": [
+          {
+            "starttime": "2026-11-25T00:00:00",
+            "endtime": "2026-12-09T00:00:00"
+          }
+        ]
+      },
       {
         "prefix": "2607:6bc0::/48",
         "timelines": [
           {
-            "starttime": "2026-11-24T00:00:00",
-            "endtime": "2026-12-08T00:00:00"
+            "starttime": "2026-11-25T00:00:00",
+            "endtime": "2026-12-09T00:00:00"
           }
         ]
       },
@@ -34,25 +43,16 @@
         "prefix": "160.79.104.0/23",
         "timelines": [
           {
-            "starttime": "2026-11-24T00:00:00",
-            "endtime": "2026-12-08T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2607:6bc0:11::/48",
-        "timelines": [
-          {
-            "starttime": "2026-11-24T00:00:00",
-            "endtime": "2026-12-08T00:00:00"
+            "starttime": "2026-11-25T00:00:00",
+            "endtime": "2026-12-09T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-24T00:00:00",
-    "query_endtime": "2026-12-08T00:00:00",
+    "query_starttime": "2026-11-25T00:00:00",
+    "query_endtime": "2026-12-09T00:00:00",
     "resource": "399358",
-    "latest_time": "2026-12-08T00:00:00",
+    "latest_time": "2026-12-09T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Anthropic",

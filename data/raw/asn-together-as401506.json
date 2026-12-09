@@ -10,32 +10,32 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-08T07:00:37.816562",
-  "query_id": "20261208065537-d9beeee1-5410-4f6f-a6b8-07a5bd0caf02",
-  "process_time": 80,
-  "server_id": "app172",
-  "build_version": "v0.12.6-2026.12.04",
-  "pipeline": "1555568",
+  "expiry": "2026-12-09T05:11:37.298601",
+  "query_id": "20261209050637-06c10cb2-5de5-45c2-9ba2-70384b28ebd4",
+  "process_time": 139,
+  "server_id": "app181",
+  "build_version": "v0.12.7-2026.12.08",
+  "pipeline": "1561425",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-08T06:55:37.817785",
+  "time": "2026-12-09T05:06:37.305843",
   "data": {
     "prefixes": [
-      {
-        "prefix": "38.79.44.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-11-24T00:00:00",
-            "endtime": "2026-12-08T00:00:00"
-          }
-        ]
-      },
       {
         "prefix": "208.185.136.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-24T00:00:00",
-            "endtime": "2026-12-08T00:00:00"
+            "starttime": "2026-11-25T00:00:00",
+            "endtime": "2026-12-09T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "38.79.44.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-25T00:00:00",
+            "endtime": "2026-12-09T00:00:00"
           }
         ]
       },
@@ -43,16 +43,16 @@
         "prefix": "216.66.16.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-24T00:00:00",
-            "endtime": "2026-12-08T00:00:00"
+            "starttime": "2026-11-25T00:00:00",
+            "endtime": "2026-12-09T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-24T00:00:00",
-    "query_endtime": "2026-12-08T00:00:00",
+    "query_starttime": "2026-11-25T00:00:00",
+    "query_endtime": "2026-12-09T00:00:00",
     "resource": "401506",
-    "latest_time": "2026-12-08T00:00:00",
+    "latest_time": "2026-12-09T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Together AI",
