@@ -10,50 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-09T05:11:33.729657",
-  "query_id": "20261209050633-41c5d61e-49a2-4566-843e-30b099d8edf2",
-  "process_time": 124,
-  "server_id": "app184",
+  "expiry": "2026-12-10T09:08:02.569357",
+  "query_id": "20261210090302-af5a25bd-a68b-47ee-a167-3a1f49827636",
+  "process_time": 110,
+  "server_id": "app199",
   "build_version": "v0.12.7-2026.12.08",
   "pipeline": "1561425",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-09T05:06:33.730924",
+  "time": "2026-12-10T09:03:02.572939",
   "data": {
     "prefixes": [
       {
-        "prefix": "81.85.8.0/21",
+        "prefix": "2a13:5946:20::/44",
         "timelines": [
           {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "81.85.0.0/21",
-        "timelines": [
-          {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "87.58.0.0/20",
-        "timelines": [
-          {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a13:5947:136::/48",
-        "timelines": [
-          {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
           }
         ]
       },
@@ -61,17 +34,8 @@
         "prefix": "2a13:5942:1020::/44",
         "timelines": [
           {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a13:5946:20::/44",
-        "timelines": [
-          {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
           }
         ]
       },
@@ -79,8 +43,26 @@
         "prefix": "89.124.32.0/21",
         "timelines": [
           {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5947:136::/48",
+        "timelines": [
+          {
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "87.58.0.0/20",
+        "timelines": [
+          {
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
           }
         ]
       },
@@ -88,16 +70,34 @@
         "prefix": "2a13:5942:420::/44",
         "timelines": [
           {
-            "starttime": "2026-11-25T00:00:00",
-            "endtime": "2026-12-09T00:00:00"
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "81.85.8.0/21",
+        "timelines": [
+          {
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "81.85.0.0/21",
+        "timelines": [
+          {
+            "starttime": "2026-11-26T00:00:00",
+            "endtime": "2026-12-10T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-25T00:00:00",
-    "query_endtime": "2026-12-09T00:00:00",
+    "query_starttime": "2026-11-26T00:00:00",
+    "query_endtime": "2026-12-10T00:00:00",
     "resource": "211318",
-    "latest_time": "2026-12-09T00:00:00",
+    "latest_time": "2026-12-10T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Nebius (UK)",
