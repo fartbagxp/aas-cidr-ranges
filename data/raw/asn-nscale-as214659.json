@@ -10,41 +10,32 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-13T08:59:53.526203",
-  "query_id": "20261213085453-0663d67c-3e19-40f9-9d3a-34a9e2bdc569",
-  "process_time": 92,
-  "server_id": "app189",
+  "expiry": "2026-12-14T09:17:45.088812",
+  "query_id": "20261214091244-f4782af8-8668-45cd-93c8-25648b169a13",
+  "process_time": 102,
+  "server_id": "app169",
   "build_version": "v0.12.8-2026.12.10",
   "pipeline": "1566251",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-13T08:54:53.528669",
+  "time": "2026-12-14T09:12:45.090520",
   "data": {
     "prefixes": [
-      {
-        "prefix": "46.148.118.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-11-29T00:00:00",
-            "endtime": "2026-12-13T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "46.148.113.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-11-29T00:00:00",
-            "endtime": "2026-12-13T00:00:00"
-          }
-        ]
-      },
       {
         "prefix": "46.148.112.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-29T00:00:00",
-            "endtime": "2026-12-13T00:00:00"
+            "starttime": "2026-11-30T00:00:00",
+            "endtime": "2026-12-14T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "46.148.118.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-30T00:00:00",
+            "endtime": "2026-12-14T00:00:00"
           }
         ]
       },
@@ -52,16 +43,25 @@
         "prefix": "193.143.123.0/24",
         "timelines": [
           {
-            "starttime": "2026-11-29T00:00:00",
-            "endtime": "2026-12-13T00:00:00"
+            "starttime": "2026-11-30T00:00:00",
+            "endtime": "2026-12-14T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "46.148.113.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-11-30T00:00:00",
+            "endtime": "2026-12-14T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-11-29T00:00:00",
-    "query_endtime": "2026-12-13T00:00:00",
+    "query_starttime": "2026-11-30T00:00:00",
+    "query_endtime": "2026-12-14T00:00:00",
     "resource": "214659",
-    "latest_time": "2026-12-13T00:00:00",
+    "latest_time": "2026-12-14T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Nscale",
