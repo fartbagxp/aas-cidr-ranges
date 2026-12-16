@@ -10,23 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-15T15:13:21.783604",
-  "query_id": "20261215150821-53be0453-b2a5-415f-9085-cb6c008cc8ee",
-  "process_time": 90,
-  "server_id": "app187",
+  "expiry": "2026-12-16T09:26:54.333530",
+  "query_id": "20261216092154-654d185a-c1e8-4781-9ef9-d6199329f415",
+  "process_time": 96,
+  "server_id": "app183",
   "build_version": "v0.12.9-2026.12.15",
   "pipeline": "1576997",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-15T15:08:21.786358",
+  "time": "2026-12-16T09:21:54.336332",
   "data": {
     "prefixes": [
       {
-        "prefix": "2001:41d0:fc00::/38",
+        "prefix": "151.127.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-12-01T08:00:00",
-            "endtime": "2026-12-15T08:00:00"
+            "starttime": "2026-12-02T00:00:00",
+            "endtime": "2026-12-16T00:00:00"
           }
         ]
       },
@@ -34,25 +34,25 @@
         "prefix": "109.190.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-12-01T08:00:00",
-            "endtime": "2026-12-15T08:00:00"
+            "starttime": "2026-12-02T00:00:00",
+            "endtime": "2026-12-16T00:00:00"
           }
         ]
       },
       {
-        "prefix": "151.127.0.0/16",
+        "prefix": "2001:41d0:fc00::/38",
         "timelines": [
           {
-            "starttime": "2026-12-01T08:00:00",
-            "endtime": "2026-12-15T08:00:00"
+            "starttime": "2026-12-02T00:00:00",
+            "endtime": "2026-12-16T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-01T08:00:00",
-    "query_endtime": "2026-12-15T08:00:00",
+    "query_starttime": "2026-12-02T00:00:00",
+    "query_endtime": "2026-12-16T00:00:00",
     "resource": "35540",
-    "latest_time": "2026-12-15T08:00:00",
+    "latest_time": "2026-12-16T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "OVHcloud (US)",

@@ -10,40 +10,40 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-15T15:17:40.916371",
-  "query_id": "20261215151240-f8a29e28-16a0-432f-b261-17e025753c0e",
-  "process_time": 95,
-  "server_id": "app192",
+  "expiry": "2026-12-16T09:27:13.867986",
+  "query_id": "20261216092213-eef38cc2-b089-4278-bae1-bbc719beef62",
+  "process_time": 84,
+  "server_id": "app160",
   "build_version": "v0.12.9-2026.12.15",
   "pipeline": "1576997",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-15T15:12:40.918920",
+  "time": "2026-12-16T09:22:13.868921",
   "data": {
     "prefixes": [
-      {
-        "prefix": "23.152.156.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-12-01T08:00:00",
-            "endtime": "2026-12-15T08:00:00"
-          }
-        ]
-      },
       {
         "prefix": "2604:4880::/32",
         "timelines": [
           {
-            "starttime": "2026-12-01T08:00:00",
-            "endtime": "2026-12-15T08:00:00"
+            "starttime": "2026-12-02T00:00:00",
+            "endtime": "2026-12-16T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "23.152.156.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-12-02T00:00:00",
+            "endtime": "2026-12-16T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-01T08:00:00",
-    "query_endtime": "2026-12-15T08:00:00",
+    "query_starttime": "2026-12-02T00:00:00",
+    "query_endtime": "2026-12-16T00:00:00",
     "resource": "36346",
-    "latest_time": "2026-12-15T08:00:00",
+    "latest_time": "2026-12-16T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Together AI (infrastructure)",
