@@ -10,41 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-17T01:44:07.541788",
-  "query_id": "20261217013907-5e3f4e44-557e-4664-8f9f-da5ef32c574d",
-  "process_time": 140,
-  "server_id": "app191",
+  "expiry": "2026-12-18T00:00:41.360098",
+  "query_id": "20261217235541-f1570950-6bc4-46c1-9001-6689c208c151",
+  "process_time": 94,
+  "server_id": "app183",
   "build_version": "v0.13.0-2026.12.16",
   "pipeline": "1579273",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-17T01:39:07.544692",
+  "time": "2026-12-17T23:55:41.363228",
   "data": {
     "prefixes": [
-      {
-        "prefix": "2a13:5943:20::/44",
-        "timelines": [
-          {
-            "starttime": "2026-12-02T16:00:00",
-            "endtime": "2026-12-16T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a13:5947:133::/48",
-        "timelines": [
-          {
-            "starttime": "2026-12-02T16:00:00",
-            "endtime": "2026-12-16T16:00:00"
-          }
-        ]
-      },
       {
         "prefix": "185.82.68.0/22",
         "timelines": [
           {
-            "starttime": "2026-12-02T16:00:00",
-            "endtime": "2026-12-16T16:00:00"
+            "starttime": "2026-12-03T16:00:00",
+            "endtime": "2026-12-17T16:00:00"
           }
         ]
       },
@@ -53,15 +35,33 @@
         "timelines": [
           {
             "starttime": "2026-12-03T16:00:00",
-            "endtime": "2026-12-16T16:00:00"
+            "endtime": "2026-12-17T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5943:20::/44",
+        "timelines": [
+          {
+            "starttime": "2026-12-03T16:00:00",
+            "endtime": "2026-12-17T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5947:133::/48",
+        "timelines": [
+          {
+            "starttime": "2026-12-03T16:00:00",
+            "endtime": "2026-12-17T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-02T16:00:00",
-    "query_endtime": "2026-12-16T16:00:00",
+    "query_starttime": "2026-12-03T16:00:00",
+    "query_endtime": "2026-12-17T16:00:00",
     "resource": "200632",
-    "latest_time": "2026-12-16T16:00:00",
+    "latest_time": "2026-12-17T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Nebius",
