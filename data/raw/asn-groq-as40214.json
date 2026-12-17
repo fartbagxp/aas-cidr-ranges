@@ -10,41 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-16T09:27:15.607448",
-  "query_id": "20261216092215-6a3f5400-a054-49a5-be2d-85f7002be911",
+  "expiry": "2026-12-17T01:44:19.362312",
+  "query_id": "20261217013919-c1d97e10-d8c8-4d6d-8b1f-d975651dbd76",
   "process_time": 94,
-  "server_id": "app183",
-  "build_version": "v0.12.9-2026.12.15",
-  "pipeline": "1576997",
+  "server_id": "app191",
+  "build_version": "v0.13.0-2026.12.16",
+  "pipeline": "1579273",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-16T09:22:15.614732",
+  "time": "2026-12-17T01:39:19.365147",
   "data": {
     "prefixes": [
-      {
-        "prefix": "124.197.0.0/20",
-        "timelines": [
-          {
-            "starttime": "2026-12-02T00:00:00",
-            "endtime": "2026-12-16T00:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "185.111.200.0/22",
-        "timelines": [
-          {
-            "starttime": "2026-12-02T00:00:00",
-            "endtime": "2026-12-16T00:00:00"
-          }
-        ]
-      },
       {
         "prefix": "2607:ee40::/32",
         "timelines": [
           {
-            "starttime": "2026-12-02T00:00:00",
-            "endtime": "2026-12-16T00:00:00"
+            "starttime": "2026-12-02T16:00:00",
+            "endtime": "2026-12-16T16:00:00"
           }
         ]
       },
@@ -52,16 +34,34 @@
         "prefix": "124.197.0.0/22",
         "timelines": [
           {
-            "starttime": "2026-12-02T00:00:00",
-            "endtime": "2026-12-16T00:00:00"
+            "starttime": "2026-12-02T16:00:00",
+            "endtime": "2026-12-16T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "124.197.0.0/20",
+        "timelines": [
+          {
+            "starttime": "2026-12-02T16:00:00",
+            "endtime": "2026-12-16T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "185.111.200.0/22",
+        "timelines": [
+          {
+            "starttime": "2026-12-02T16:00:00",
+            "endtime": "2026-12-16T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-02T00:00:00",
-    "query_endtime": "2026-12-16T00:00:00",
+    "query_starttime": "2026-12-02T16:00:00",
+    "query_endtime": "2026-12-16T16:00:00",
     "resource": "40214",
-    "latest_time": "2026-12-16T00:00:00",
+    "latest_time": "2026-12-16T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Groq (GroqCloud)",
