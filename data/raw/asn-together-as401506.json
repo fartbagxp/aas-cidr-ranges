@@ -10,32 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-19T00:03:07.295309",
-  "query_id": "20261218235807-62d89066-2829-44e0-a538-7f8047bda561",
-  "process_time": 95,
-  "server_id": "app194",
+  "expiry": "2026-12-19T05:34:42.696427",
+  "query_id": "20261219052942-867f0ade-bd50-4500-9f26-902483fbecac",
+  "process_time": 103,
+  "server_id": "app182",
   "build_version": "v0.13.0-2026.12.16",
   "pipeline": "1579273",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-18T23:58:07.298916",
+  "time": "2026-12-19T05:29:42.697662",
   "data": {
     "prefixes": [
-      {
-        "prefix": "208.185.136.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
-          }
-        ]
-      },
       {
         "prefix": "38.79.44.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
           }
         ]
       },
@@ -43,16 +34,25 @@
         "prefix": "216.66.16.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "208.185.136.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-04T16:00:00",
-    "query_endtime": "2026-12-18T16:00:00",
+    "query_starttime": "2026-12-05T00:00:00",
+    "query_endtime": "2026-12-19T00:00:00",
     "resource": "401506",
-    "latest_time": "2026-12-18T16:00:00",
+    "latest_time": "2026-12-19T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Together AI",

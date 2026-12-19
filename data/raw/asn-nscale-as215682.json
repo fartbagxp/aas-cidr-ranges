@@ -10,68 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-19T00:02:59.353377",
-  "query_id": "20261218235759-b9476133-a823-42d6-87c5-96bf5a3ab856",
-  "process_time": 107,
-  "server_id": "app170",
+  "expiry": "2026-12-19T05:34:42.233470",
+  "query_id": "20261219052942-ac49a669-932b-4199-8ce9-0d3cac839fad",
+  "process_time": 98,
+  "server_id": "app160",
   "build_version": "v0.13.0-2026.12.16",
   "pipeline": "1579273",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-18T23:57:59.355890",
+  "time": "2026-12-19T05:29:42.234648",
   "data": {
     "prefixes": [
-      {
-        "prefix": "46.148.115.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "46.148.114.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "46.148.117.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
-          }
-        ]
-      },
       {
         "prefix": "46.148.127.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a0b:92c1::/40",
-        "timelines": [
-          {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a0b:92c0::/44",
-        "timelines": [
-          {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
           }
         ]
       },
@@ -79,8 +34,17 @@
         "prefix": "46.148.116.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a0b:92c1::/40",
+        "timelines": [
+          {
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
           }
         ]
       },
@@ -88,16 +52,52 @@
         "prefix": "193.143.78.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-04T16:00:00",
-            "endtime": "2026-12-18T16:00:00"
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "46.148.114.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a0b:92c0::/44",
+        "timelines": [
+          {
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "46.148.117.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "46.148.115.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-12-05T00:00:00",
+            "endtime": "2026-12-19T00:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-04T16:00:00",
-    "query_endtime": "2026-12-18T16:00:00",
+    "query_starttime": "2026-12-05T00:00:00",
+    "query_endtime": "2026-12-19T00:00:00",
     "resource": "215682",
-    "latest_time": "2026-12-18T16:00:00",
+    "latest_time": "2026-12-19T00:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Nscale",
