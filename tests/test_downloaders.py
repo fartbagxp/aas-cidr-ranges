@@ -18,18 +18,25 @@ from src.dl.download_apple import AppleCidrDownloader
 from src.dl.download_asn import AsnCidrDownloader
 from src.dl.download_bing import BingCidrDownloader
 from src.dl.download_duckduckgo import DuckDuckGoCidrDownloader
+from src.dl.download_geocodio import GeocodioCidrDownloader
 from src.dl.download_google_crawlers import GoogleCrawlerCidrDownloader
 from src.dl.download_mistral import MistralCidrDownloader
 from src.dl.download_openai import OpenAICidrDownloader
 from src.dl.download_perplexity import PerplexityCidrDownloader
+from src.dl.download_sail import SailCidrDownloader
 from src.dl.download_statuscake import StatusCakeCidrDownloader
 from src.dl.download_telegram import TelegramCidrDownloader
 
 
 class FakeResponse:
-    def __init__(self, text='', json_data=None):
+    def __init__(self, text='', json_data=None, status_code=200):
         self.text = text
         self._json_data = json_data
+        self.status_code = status_code
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.exceptions.HTTPError(f'{self.status_code} error')
 
     def json(self):
         if self._json_data is None:
@@ -188,6 +195,87 @@ class TestStatusCake:
 
         monkeypatch.setattr(requests, 'get', fake_get)
         assert StatusCakeCidrDownloader().get_range() is None
+
+
+class TestGeocodio:
+    def test_get_range(self, monkeypatch):
+        text = '# Geocodio Standard\n148.251.180.143\n5.78.31.136\n'
+
+        def fake_get(url, timeout=30):
+            assert url == 'https://api.geocod.io/ip_addresses.txt'
+            return FakeResponse(text=text)
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        assert GeocodioCidrDownloader().get_range() == text
+
+    def test_get_range_returns_none_on_http_error(self, monkeypatch):
+        def fake_get(url, timeout=30):
+            return FakeResponse(text='Not Found', status_code=404)
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        assert GeocodioCidrDownloader().get_range() is None
+
+
+SAIL_TOML = """schema        = "draft-kelley-webbotauth-sail-00"
+modified      = 2026-11-14T02:20:00Z
+expires_after = 3600
+
+[[prefix_sets]]
+name          = "agentic-browser-use"
+exclusive     = true
+ipv4_prefixes = ["192.0.2.1", "198.51.100.0/24"]
+ipv6_prefixes = []
+
+[[services]]
+name        = "Claude-Agent"
+exhaustive  = true
+prefix_sets = ["agentic-browser-use"]
+"""
+
+
+class TestSail:
+    def test_get_config_names(self):
+        names = {c['name'] for c in SailCidrDownloader().get_config()}
+        assert names == {'anthropic-sail.json', 'openai-sail.json'}
+
+    def test_get_range_converts_toml_to_json(self, monkeypatch):
+        def fake_get(url, timeout=30):
+            assert url == 'https://claude.com/.well-known/sail'
+            return FakeResponse(text=SAIL_TOML)
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        downloader = SailCidrDownloader()
+        config = next(c for c in downloader.get_config() if c['name'] == 'anthropic-sail.json')
+        result = downloader.get_range(config)
+
+        # Must be serializable as-is; TOML datetimes become ISO strings.
+        json.dumps(result)
+        assert result['modified'] == '2026-11-14T02:20:00+00:00'
+        assert result['prefix_sets'][0]['ipv4_prefixes'] == ['192.0.2.1', '198.51.100.0/24']
+        assert result['services'][0]['name'] == 'Claude-Agent'
+        assert result['for'] == config['for']
+        assert result['segments'] == ['frontier-lab']
+
+    def test_get_range_rejects_html_fallback(self, monkeypatch):
+        # Some hosts (e.g. chatgpt.com) answer 200 with an HTML app shell.
+        def fake_get(url, timeout=30):
+            return FakeResponse(text='<!DOCTYPE html><html></html>')
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        downloader = SailCidrDownloader()
+        assert downloader.get_range(downloader.get_config()[0]) is None
+
+    def test_get_range_returns_none_on_http_error(self, monkeypatch):
+        def fake_get(url, timeout=30):
+            return FakeResponse(text='Not Found', status_code=404)
+
+        monkeypatch.setattr(requests, 'get', fake_get)
+        downloader = SailCidrDownloader()
+        assert downloader.get_range(downloader.get_config()[0]) is None
+
+    def test_segments_are_known(self):
+        for c in SailCidrDownloader().get_config():
+            assert c['segments'] and set(c['segments']) <= SEGMENTS, c['name']
 
 
 SEGMENTS = {'hyperscaler', 'neocloud', 'frontier-lab', 'intermediary', 'big-tech'}

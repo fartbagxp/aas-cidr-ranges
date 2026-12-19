@@ -70,6 +70,10 @@ Meta, Anthropic, OpenAI, xAI and Mistral were added 2026-12-03.
 - [ ] **Anthropic API** (160.79.104.0/23, 2607:6bc0::/48) — documented at
       https://docs.anthropic.com/en/api/ip-addresses, no JSON feed; covered by
       the AS399358 ASN file for now
+- [x] **SAIL (`/.well-known/sail`)** — added 2026-12-19 via src/dl/download_sail.py
+      for claude.com (Claude-Agent browser use) and openai.com (MCP / connectors).
+      Not published by claude.ai, perplexity.ai, chatgpt.com, api.anthropic.com
+      or api.openai.com; re-check periodically
 - [ ] **xAI, Common Crawl (CCBot)** — no first-party IP feed published
 - [ ] **Render** — per-region outbound ranges, dashboard only
 - **Cohere** — AS36466 "Cohere Communications" is an unrelated telecom; do not add
