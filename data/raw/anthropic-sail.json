@@ -1,0 +1,37 @@
+{
+  "schema": "draft-kelley-webbotauth-sail-00",
+  "modified": "2026-11-14T02:20:00+00:00",
+  "expires_after": 3600,
+  "prefix_sets": [
+    {
+      "name": "agentic-browser-use",
+      "exclusive": true,
+      "ipv4_prefixes": [
+        "136.71.21.147",
+        "34.31.25.14",
+        "34.67.187.248",
+        "34.71.122.171",
+        "34.70.177.231",
+        "34.66.255.143",
+        "34.68.65.207",
+        "34.171.207.92",
+        "34.60.73.195",
+        "153.61.208.16"
+      ],
+      "ipv6_prefixes": []
+    }
+  ],
+  "services": [
+    {
+      "name": "Claude-Agent",
+      "exhaustive": true,
+      "prefix_sets": [
+        "agentic-browser-use"
+      ]
+    }
+  ],
+  "for": "Anthropic SAIL (Claude-Agent agentic browser use egress)",
+  "segments": [
+    "frontier-lab"
+  ]
+}

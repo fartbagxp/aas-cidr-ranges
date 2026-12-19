@@ -18,6 +18,7 @@ from src.dl.download_datadog import DatadogCidrDownloader
 from src.dl.download_digitalocean import DigitalOceanCidrDownloader
 from src.dl.download_fastly import FastlyCidrDownloader
 from src.dl.download_gcore import GcoreCidrDownloader
+from src.dl.download_geocodio import GeocodioCidrDownloader
 from src.dl.download_github import GithubCidrDownloader
 from src.dl.download_google import GcpCidrDownloader
 from src.dl.download_google_crawlers import GoogleCrawlerCidrDownloader
@@ -37,6 +38,7 @@ from src.dl.download_pagerduty import PagerDutyCidrDownloader
 from src.dl.download_perplexity import PerplexityCidrDownloader
 from src.dl.download_twilio import TwilioCidrDownloader
 from src.dl.download_webex import WebexCidrDownloader
+from src.dl.download_sail import SailCidrDownloader
 from src.dl.download_salesforce import SalesforceCidrDownloader
 from src.dl.download_seqera import SeqeraCidrDownloader
 from src.dl.download_starlink import StarlinkCidrDownloader
@@ -327,10 +329,22 @@ def update():
       if result is not None:
         writer.write(f"data/raw/{config['name']}", json.dumps(result, indent=2))
 
+  # SAIL (/.well-known/sail) TOML documents, converted to JSON.
+  sail_downloader = SailCidrDownloader()
+  for config in sail_downloader.get_config():
+    result = sail_downloader.get_range(config)
+    if result is not None:
+      writer.write(f"data/raw/{config['name']}", json.dumps(result, indent=2))
+
   statuscake_downloader = StatusCakeCidrDownloader()
   result = statuscake_downloader.get_range()
   if result is not None:
     writer.write('data/raw/statuscake.txt', result)
+
+  geocodio_downloader = GeocodioCidrDownloader()
+  result = geocodio_downloader.get_range()
+  if result is not None:
+    writer.write('data/raw/geocodio.txt', result)
 
 def main():
   update()
