@@ -10,32 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-19T23:39:51.252162",
-  "query_id": "20261219233451-34a6f082-3aba-4e8b-9309-a6c77a09b599",
-  "process_time": 104,
-  "server_id": "app168",
+  "expiry": "2026-12-20T23:58:47.872006",
+  "query_id": "20261220235347-079c7534-e319-4f8c-a97c-898455bbbdd4",
+  "process_time": 111,
+  "server_id": "app164",
   "build_version": "v0.13.0-2026.12.16",
   "pipeline": "1579273",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-19T23:34:51.255155",
+  "time": "2026-12-20T23:53:47.879542",
   "data": {
     "prefixes": [
       {
-        "prefix": "83.228.128.0/18",
+        "prefix": "2607:241::/32",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "198.176.96.0/20",
-        "timelines": [
-          {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -43,8 +34,8 @@
         "prefix": "216.153.48.0/20",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -52,26 +43,17 @@
         "prefix": "2607:240::/32",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
       {
-        "prefix": "2607:241::/32",
+        "prefix": "83.228.128.0/18",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "192.112.160.0/20",
-        "timelines": [
-          {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -79,8 +61,17 @@
         "prefix": "166.19.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "192.112.160.0/20",
+        "timelines": [
+          {
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -88,16 +79,25 @@
         "prefix": "207.53.232.0/22",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "198.176.96.0/20",
+        "timelines": [
+          {
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-05T16:00:00",
-    "query_endtime": "2026-12-19T16:00:00",
+    "query_starttime": "2026-12-06T16:00:00",
+    "query_endtime": "2026-12-20T16:00:00",
     "resource": "33425",
-    "latest_time": "2026-12-19T16:00:00",
+    "latest_time": "2026-12-20T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "CoreWeave",

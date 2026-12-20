@@ -10,32 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-19T23:39:50.633747",
-  "query_id": "20261219233450-c718195a-19dd-4c59-8b70-6aa6c6a71951",
-  "process_time": 86,
-  "server_id": "app189",
+  "expiry": "2026-12-20T23:58:43.440973",
+  "query_id": "20261220235343-d9bd6ed8-10db-4996-8b44-3d1726dd1d64",
+  "process_time": 102,
+  "server_id": "app192",
   "build_version": "v0.13.0-2026.12.16",
   "pipeline": "1579273",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-19T23:34:50.635426",
+  "time": "2026-12-20T23:53:43.444190",
   "data": {
     "prefixes": [
       {
-        "prefix": "91.213.185.0/24",
+        "prefix": "150.251.84.0/22",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "45.151.90.0/24",
-        "timelines": [
-          {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -43,8 +34,8 @@
         "prefix": "150.251.80.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -52,8 +43,17 @@
         "prefix": "2a06:2c87:ff00::/40",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "45.151.90.0/24",
+        "timelines": [
+          {
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
@@ -61,25 +61,25 @@
         "prefix": "150.251.81.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       },
       {
-        "prefix": "150.251.84.0/22",
+        "prefix": "91.213.185.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-05T16:00:00",
-            "endtime": "2026-12-19T16:00:00"
+            "starttime": "2026-12-06T16:00:00",
+            "endtime": "2026-12-20T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-05T16:00:00",
-    "query_endtime": "2026-12-19T16:00:00",
+    "query_starttime": "2026-12-06T16:00:00",
+    "query_endtime": "2026-12-20T16:00:00",
     "resource": "209952",
-    "latest_time": "2026-12-19T16:00:00",
+    "latest_time": "2026-12-20T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Mistral Compute",
