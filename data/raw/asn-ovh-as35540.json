@@ -10,32 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-22T02:31:50.352496",
-  "query_id": "20261222022650-143a65cd-8104-454d-8ca5-8ba03ea0756f",
-  "process_time": 89,
-  "server_id": "app177",
-  "build_version": "v0.13.1-2026.12.21",
-  "pipeline": "1590203",
+  "expiry": "2026-12-23T00:52:31.070546",
+  "query_id": "20261223004730-39e3868e-4bb9-461e-82a9-241b8e8814c3",
+  "process_time": 85,
+  "server_id": "app173",
+  "build_version": "v0.13.2-2026.12.22",
+  "pipeline": "1592223",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-22T02:26:50.354988",
+  "time": "2026-12-23T00:47:31.072758",
   "data": {
     "prefixes": [
       {
         "prefix": "109.190.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-12-07T16:00:00",
-            "endtime": "2026-12-21T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "151.127.0.0/16",
-        "timelines": [
-          {
-            "starttime": "2026-12-07T16:00:00",
-            "endtime": "2026-12-21T16:00:00"
+            "starttime": "2026-12-08T16:00:00",
+            "endtime": "2026-12-22T16:00:00"
           }
         ]
       },
@@ -43,16 +34,25 @@
         "prefix": "2001:41d0:fc00::/38",
         "timelines": [
           {
-            "starttime": "2026-12-07T16:00:00",
-            "endtime": "2026-12-21T16:00:00"
+            "starttime": "2026-12-08T16:00:00",
+            "endtime": "2026-12-22T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "151.127.0.0/16",
+        "timelines": [
+          {
+            "starttime": "2026-12-08T16:00:00",
+            "endtime": "2026-12-22T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-07T16:00:00",
-    "query_endtime": "2026-12-21T16:00:00",
+    "query_starttime": "2026-12-08T16:00:00",
+    "query_endtime": "2026-12-22T16:00:00",
     "resource": "35540",
-    "latest_time": "2026-12-21T16:00:00",
+    "latest_time": "2026-12-22T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "OVHcloud (US)",
