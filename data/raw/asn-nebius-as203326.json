@@ -10,32 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-24T01:00:52.368234",
-  "query_id": "20261224005552-bb1adadd-4183-4bdb-8e54-a5ef87c0b45a",
-  "process_time": 104,
-  "server_id": "app172",
-  "build_version": "v0.13.3-2026.12.23",
-  "pipeline": "1593831",
+  "expiry": "2026-12-25T00:56:04.531209",
+  "query_id": "20261225005104-edc13e2b-595b-42fc-8671-d71de1caa711",
+  "process_time": 115,
+  "server_id": "app179",
+  "build_version": "v0.13.4-2026.12.24",
+  "pipeline": "1595735",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-24T00:55:52.371418",
+  "time": "2026-12-25T00:51:04.536513",
   "data": {
     "prefixes": [
-      {
-        "prefix": "213.239.184.0/21",
-        "timelines": [
-          {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
-          }
-        ]
-      },
       {
         "prefix": "213.239.177.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       },
@@ -43,17 +34,8 @@
         "prefix": "2a13:5942:820::/44",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "2a13:5947:13a::/48",
-        "timelines": [
-          {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       },
@@ -61,16 +43,34 @@
         "prefix": "213.239.176.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2a13:5947:13a::/48",
+        "timelines": [
+          {
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "213.239.184.0/21",
+        "timelines": [
+          {
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-09T16:00:00",
-    "query_endtime": "2026-12-23T16:00:00",
+    "query_starttime": "2026-12-10T16:00:00",
+    "query_endtime": "2026-12-24T16:00:00",
     "resource": "203326",
-    "latest_time": "2026-12-23T16:00:00",
+    "latest_time": "2026-12-24T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Nebius (Madrid)",

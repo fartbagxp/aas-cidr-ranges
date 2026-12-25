@@ -10,23 +10,23 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-24T01:00:49.976509",
-  "query_id": "20261224005549-cc804dfd-2977-42da-b133-35d707c9e57d",
-  "process_time": 117,
-  "server_id": "app193",
-  "build_version": "v0.13.3-2026.12.23",
-  "pipeline": "1593831",
+  "expiry": "2026-12-25T00:56:01.281641",
+  "query_id": "20261225005101-e2dcef02-0821-422e-9926-0982af16cd30",
+  "process_time": 103,
+  "server_id": "app196",
+  "build_version": "v0.13.4-2026.12.24",
+  "pipeline": "1595735",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-24T00:55:49.979330",
+  "time": "2026-12-25T00:51:01.283900",
   "data": {
     "prefixes": [
       {
-        "prefix": "2607:240::/32",
+        "prefix": "198.176.96.0/20",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       },
@@ -34,44 +34,8 @@
         "prefix": "2607:241::/32",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "192.112.160.0/20",
-        "timelines": [
-          {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "207.53.232.0/22",
-        "timelines": [
-          {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "166.19.0.0/16",
-        "timelines": [
-          {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "216.153.48.0/20",
-        "timelines": [
-          {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       },
@@ -79,25 +43,61 @@
         "prefix": "83.228.128.0/18",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       },
       {
-        "prefix": "198.176.96.0/20",
+        "prefix": "166.19.0.0/16",
         "timelines": [
           {
-            "starttime": "2026-12-09T16:00:00",
-            "endtime": "2026-12-23T16:00:00"
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "192.112.160.0/20",
+        "timelines": [
+          {
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "216.153.48.0/20",
+        "timelines": [
+          {
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "2607:240::/32",
+        "timelines": [
+          {
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
+          }
+        ]
+      },
+      {
+        "prefix": "207.53.232.0/22",
+        "timelines": [
+          {
+            "starttime": "2026-12-10T16:00:00",
+            "endtime": "2026-12-24T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-09T16:00:00",
-    "query_endtime": "2026-12-23T16:00:00",
+    "query_starttime": "2026-12-10T16:00:00",
+    "query_endtime": "2026-12-24T16:00:00",
     "resource": "33425",
-    "latest_time": "2026-12-23T16:00:00",
+    "latest_time": "2026-12-24T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "CoreWeave",
