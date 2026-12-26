@@ -10,23 +10,32 @@
   "data_call_name": "announced-prefixes",
   "data_call_status": "supported",
   "cached": false,
-  "expiry": "2026-12-25T00:56:02.500303",
-  "query_id": "20261225005102-f9271de1-3cf8-407d-9536-a014dd1f79e7",
-  "process_time": 87,
-  "server_id": "app173",
+  "expiry": "2026-12-26T00:43:09.982789",
+  "query_id": "20261226003809-c25b7a17-a8d9-4e6d-b71d-408bfd9f086a",
+  "process_time": 100,
+  "server_id": "app193",
   "build_version": "v0.13.4-2026.12.24",
   "pipeline": "1595735",
   "status": "ok",
   "status_code": 200,
-  "time": "2026-12-25T00:51:02.501300",
+  "time": "2026-12-26T00:38:09.984594",
   "data": {
     "prefixes": [
+      {
+        "prefix": "216.147.114.0/23",
+        "timelines": [
+          {
+            "starttime": "2026-12-11T16:00:00",
+            "endtime": "2026-12-25T16:00:00"
+          }
+        ]
+      },
       {
         "prefix": "216.147.117.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-10T16:00:00",
-            "endtime": "2026-12-24T16:00:00"
+            "starttime": "2026-12-11T16:00:00",
+            "endtime": "2026-12-25T16:00:00"
           }
         ]
       },
@@ -34,8 +43,8 @@
         "prefix": "160.211.16.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-10T16:00:00",
-            "endtime": "2026-12-24T16:00:00"
+            "starttime": "2026-12-11T16:00:00",
+            "endtime": "2026-12-25T16:00:00"
           }
         ]
       },
@@ -43,17 +52,8 @@
         "prefix": "160.211.15.0/24",
         "timelines": [
           {
-            "starttime": "2026-12-10T16:00:00",
-            "endtime": "2026-12-24T16:00:00"
-          }
-        ]
-      },
-      {
-        "prefix": "216.147.114.0/23",
-        "timelines": [
-          {
-            "starttime": "2026-12-10T16:00:00",
-            "endtime": "2026-12-24T16:00:00"
+            "starttime": "2026-12-11T16:00:00",
+            "endtime": "2026-12-25T16:00:00"
           }
         ]
       },
@@ -66,15 +66,15 @@
           },
           {
             "starttime": "2026-12-18T08:00:00",
-            "endtime": "2026-12-24T16:00:00"
+            "endtime": "2026-12-25T16:00:00"
           }
         ]
       }
     ],
-    "query_starttime": "2026-12-10T16:00:00",
-    "query_endtime": "2026-12-24T16:00:00",
+    "query_starttime": "2026-12-11T16:00:00",
+    "query_endtime": "2026-12-25T16:00:00",
     "resource": "401405",
-    "latest_time": "2026-12-24T16:00:00",
+    "latest_time": "2026-12-25T16:00:00",
     "earliest_time": "2000-08-01T00:00:00"
   },
   "for": "Crusoe",
